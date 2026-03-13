@@ -1,0 +1,28 @@
+# 编译产物
+benchmark
+*.o
+*.a
+*.so
+
+# CUDA 中间文件
+*.fatbin
+*.cubin
+*.ptx
+
+# benchmark 输出
+results/*.csv
+results/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
